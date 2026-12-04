@@ -26,7 +26,9 @@ Key principle used:
 #### By target
 | Spear phishing                         | Whaling                                  | BEC(business email compromise)                                                   |
 | -------------------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------- |
-| Highly targeted at specific individual | Targeting high ranking individual(whale) | Impersonating company executive using business email to wire money from employee |
+| Highly targeted at specific individual | Same as spear                            | Impersonating company executive using business email to wire money from employee |
+| wide cast across a team                | target SINGULAR high profile individual. |                                                                                  |
+| usually single                         | long term campaign over multiple efforts |                                                                                  |
 #### By Technique
 | Deceptive phishing                   | Pharming                                                                | [[MITM phishing]]                                            | Evil twin Phishing                  | Angler phishing                             |
 | ------------------------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------- | ------------------------------------------- |

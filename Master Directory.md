@@ -765,8 +765,9 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[url_routing|url routing]]
 >
 
-> [!folder]- thm (23 notes)
-> > [!note]- Offensive security (6 notes)
+> [!folder]- thm (24 notes)
+> > [!note]- Offensive security (7 notes)
+> > - [[thm/Offsec/Session 10|Session 10]]
 > > - [[thm/Offsec/Session 3|Session 3]]
 > > - [[thm/Offsec/Session 4|Session 4]]
 > > - [[thm/Offsec/Session 5|Session 5]]

@@ -1,0 +1,12 @@
+### Phishing 
+- email phishing
+	- mode
+		- email attachments
+			- office document
+			- pdf
+			- 7zip/zip
+			- shortcut files
+			- calender invites
+- pretext
+	- fabricated stories that gains a victim's trust 
+	- 
