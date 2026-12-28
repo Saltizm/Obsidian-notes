@@ -1,6 +1,6 @@
 ---
 index: true
-course: "Independent study"
+course: "CSCI369"
 chapter: "Independent study"
 concept: "URL encoding"
 ---

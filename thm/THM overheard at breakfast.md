@@ -1,6 +1,6 @@
 ---
 index: true
-course: "Independent study"
+course: "thm"
 chapter: "Cybersecurity practice"
 concept: "THM overheard at breakfast"
 ---

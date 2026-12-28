@@ -1,6 +1,6 @@
 ---
 index: true
-course: "Independent study"
+course: "CSCI369"
 chapter: "Cybersecurity practice"
 concept: "ARP Test and ARP Spoofing"
 ---

@@ -116,7 +116,18 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSCI323/tutorial/Bayes|Bayes]]
 >
 
-> [!folder]- CSCI369 (48 notes)
+> [!folder]- CSCI369 (61 notes)
+> > [!note]- Assignments (4 notes)
+> > - [[CSCI369/Assignment 1 hash cracking|Assignment 1 hash cracking]]
+> > - [[CSCI369/Assignment 1 Lab environment|Assignment 1 Lab Environment]]
+> > - [[CSCI369/Assignment1 Ransomware|Assignment1 Ransomware]]
+> > - [[CSCI369/Assignment1 Reverse shell|Assignment1 Reverse shell]]
+>
+> > [!note]- Cybersecurity practice (3 notes)
+> > - [[CSCI369/Assignment1 ARPscanner|ARP Scanner]]
+> > - [[CSCI369/Assignment1 ARPtest and ARPspoof|ARP Test and ARP Spoofing]]
+> > - [[CSCI369/ethical hacking revision outline|ethical hacking revision outline]]
+>
 > > [!note]- Ethical hacking foundations (24 notes)
 > > - [[CSCI369/ARP poisoning|ARP poisoning]]
 > > - [[CSCI369/Auxiliary|Auxiliary]]
@@ -149,6 +160,14 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSCI369/Netcat|Netcat]]
 > > - [[CSCI369/Payload|Payload]]
 > > - [[CSCI369/Server-side Exploit|Server-side Exploit]]
+>
+> > [!note]- Independent study (6 notes)
+> > - [[CSCI369/Content-Type|Content-Type]]
+> > - [[CSCI369/DOM|DOM]]
+> > - [[CSCI369/html encoding|html encoding]]
+> > - [[CSCI369/session 8|session 8]]
+> > - [[CSCI369/URL encoding|URL encoding]]
+> > - [[CSCI369/url_routing|url routing]]
 >
 > > [!note]- Reconnaissance (6 notes)
 > > - [[CSCI369/DNS poisoning|DNS poisoning]]
@@ -359,7 +378,7 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSIT 235/Super key|Super key]]
 >
 
-> [!folder]- CSIT114 (37 notes)
+> [!folder]- CSIT114 (38 notes)
 > > [!note]- Core definitions (9 notes)
 > > - [[CSIT114/Definitions/Break-even point|Break-even point]]
 > > - [[CSIT114/Definitions/Functionality|Functionality]]
@@ -377,6 +396,9 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSIT114/PM strats/SCRUM|Scrum]]
 > > - [[CSIT114/PM strats/Spiral|Spiral]]
 > > - [[CSIT114/PM strats/Waterfall methodology|Waterfall methodology]]
+>
+> > [!note]- Independent study (1 notes)
+> > - [[CSIT114/Software dev T1|Software dev T1]]
 >
 > > [!note]- SDLC stages (3 notes)
 > > - [[CSIT114/SDLC steps/Obtaining Approval|Obtaining Approval]]
@@ -461,7 +483,7 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSIT224/WBS (work breakdown structure)|WBS (work breakdown structure)]]
 >
 
-> [!folder]- CSIT302 (142 notes)
+> [!folder]- CSIT302 (146 notes)
 > > [!note]- Application security (12 notes)
 > > - [[CSIT302/Broken authentication|Broken authentication]]
 > > - [[CSIT302/Bruteforce attack|Bruteforce attack]]
@@ -514,6 +536,12 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSIT302/pass the ticket|pass the ticket]]
 > > - [[CSIT302/SID|SID]]
 > > - [[CSIT302/Vertical privilege escalation|Vertical privilege escalation]]
+>
+> > [!note]- Independent study (4 notes)
+> > - [[CSIT302/CIA triad|CIA triad]]
+> > - [[CSIT302/Risk mitigation plan|Risk mitigation plan]]
+> > - [[CSIT302/Session 6|Session 6]]
+> > - [[CSIT302/session 7|session 7]]
 >
 > > [!note]- Malware and post-exploitation (11 notes)
 > > - [[CSIT302/Dynamic code obfuscation|Dynamic code obfuscation]]
@@ -625,14 +653,6 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[CSIT302/Tailgating|Tailgating]]
 >
 
-> [!folder]- Independent study (4 notes)
-> > [!note]- Assignments (4 notes)
-> > - [[Assignment 1 hash cracking|Assignment 1 hash cracking]]
-> > - [[Assignment 1 Lab environment|Assignment 1 Lab Environment]]
-> > - [[Assignment1 Ransomware|Assignment1 Ransomware]]
-> > - [[Assignment1 Reverse shell|Assignment1 Reverse shell]]
->
-
 > [!folder]- ISIT 312 (9 notes)
 > > [!note]- Big data platforms (8 notes)
 > > - [[ISIT 312/apache hadoop|apache hadoop]]
@@ -740,36 +760,22 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[42sg/VIM|VIM]]
 >
 
-> [!folder]- Independent study (21 notes)
-> > [!note]- Cybersecurity practice (4 notes)
-> > - [[Assignment1 ARPscanner|ARP Scanner]]
-> > - [[Assignment1 ARPtest and ARPspoof|ARP Test and ARP Spoofing]]
-> > - [[ethical hacking revision outline|ethical hacking revision outline]]
-> > - [[THM overheard at breakfast|THM overheard at breakfast]]
->
-> > [!note]- Independent study (15 notes)
-> > - [[CIA triad|CIA triad]]
-> > - [[Content-Type|Content-Type]]
-> > - [[DOM|DOM]]
-> > - [[exam spec|exam spec]]
-> > - [[html encoding|html encoding]]
-> > - [[Meeting minute 4|Meeting minute 4]]
-> > - [[Risk mitigation plan|Risk mitigation plan]]
-> > - [[Session 6|Session 6]]
-> > - [[session 7|session 7]]
-> > - [[session 8|session 8]]
-> > - [[Software dev T1|Software dev T1]]
-> > - [[T1|T1]]
-> > - [[Tutorial  2|Tutorial  2]]
-> > - [[URL encoding|URL encoding]]
-> > - [[url_routing|url routing]]
+> [!folder]- Independent study (6 notes)
+> > [!note]- Independent study (4 notes)
+> > - [[Misc/exam spec|exam spec]]
+> > - [[Misc/Meeting minute 4|Meeting minute 4]]
+> > - [[Misc/T1|T1]]
+> > - [[Misc/Tutorial  2|Tutorial  2]]
 >
 > > [!note]- Offensive security (2 notes)
 > > - [[thm/Offsec/session 11|Phishing]]
 > > - [[thm/Offsec/Session 12|Windows Privilege Escalation]]
 >
 
-> [!folder]- thm (24 notes)
+> [!folder]- thm (25 notes)
+> > [!note]- Cybersecurity practice (1 notes)
+> > - [[thm/THM overheard at breakfast|THM overheard at breakfast]]
+>
 > > [!note]- Offensive security (7 notes)
 > > - [[thm/Offsec/Session 10|Session 10]]
 > > - [[thm/Offsec/Session 3|Session 3]]

@@ -1,6 +1,6 @@
 ---
 index: true
-course: "Independent study"
+course: "CSIT302"
 chapter: "Independent study"
 concept: "Session 6"
 ---

@@ -1,6 +1,6 @@
 ---
 index: true
-course: "Independent study"
+course: "CSIT114"
 chapter: "Independent study"
 concept: "Software dev T1"
 ---
