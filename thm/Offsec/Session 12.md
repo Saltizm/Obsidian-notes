@@ -1,4 +1,11 @@
- Windows Privilege Escalation
+---
+index: true
+course: "Independent study"
+chapter: "Offensive security"
+concept: "Windows privilege escalation"
+---
+
+# Windows Privilege Escalation
 tools
 - mimikatz
 - scheduled task

@@ -1,4 +1,12 @@
-### Phishing 
+---
+index: true
+course: "Independent study"
+chapter: "Offensive security"
+concept: "Phishing"
+---
+
+# Phishing
+
 - email phishing
 	- clone phishing - (imitation of legit services)
 	- mode

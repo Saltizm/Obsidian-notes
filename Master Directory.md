@@ -740,7 +740,7 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[42sg/VIM|VIM]]
 >
 
-> [!folder]- Independent study (19 notes)
+> [!folder]- Independent study (21 notes)
 > > [!note]- Cybersecurity practice (4 notes)
 > > - [[Assignment1 ARPscanner|ARP Scanner]]
 > > - [[Assignment1 ARPtest and ARPspoof|ARP Test and ARP Spoofing]]
@@ -763,6 +763,10 @@ This directory is generated from note frontmatter. Create new study notes from
 > > - [[Tutorial  2|Tutorial  2]]
 > > - [[URL encoding|URL encoding]]
 > > - [[url_routing|url routing]]
+>
+> > [!note]- Offensive security (2 notes)
+> > - [[thm/Offsec/session 11|Phishing]]
+> > - [[thm/Offsec/Session 12|Windows Privilege Escalation]]
 >
 
 > [!folder]- thm (24 notes)
